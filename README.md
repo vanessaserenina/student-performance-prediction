@@ -1,8 +1,16 @@
 # 🎓 Student Academic Performance Prediction
 
-A machine learning project that predicts whether a secondary school student will **pass or fail** their Portuguese language course based on demographic, family, school, and lifestyle factors. Two classification models — **Random Forest** and **Artificial Neural Network (MLP)** — are compared using a structured ML pipeline.
+**Compare two classifiers that predict whether a student will pass a Portuguese language course.**
 
----
+[Run the notebook](#-getting-started) · [Model results](#-model-performance) · [Dataset and labels](#-dataset)
+
+## Workflow
+
+The notebook labels grades of 13/20 or above as a pass, prepares demographic and school features, and makes a stratified train/test split. It tunes a Random Forest and a multilayer perceptron with cross-validation, then compares them on the held-out split.
+
+## Example walkthrough
+
+Start with **F1** in the results table. The multilayer perceptron scored **93.79%** on the held-out split and the Random Forest scored **92.20%**. On five-fold cross-validation, the Random Forest had the higher F1. Read both rows when comparing the models.
 
 ## 📊 Model Performance
 
